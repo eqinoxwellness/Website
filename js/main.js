@@ -26,6 +26,10 @@ const CLINIC_CONFIG = {
   // Meta Pixel ID (Facebook & Instagram Ads)
   metaPixelId: '1637402514597798',
 
+  // Google Ads Conversion ID & Labels
+  googleAdsId: 'AW-18494159668',
+  googleAdsWhatsAppConversionLabel: '0o3MCNCn3ZcdELT22fJE',
+
   // Google Apps Script Web App URL for Google Sheets lead recording
   googleSheetWebAppUrl: 'https://script.google.com/macros/s/AKfycbw0tM81Na6P8izDEher3KZvGmshmATs2RXco7g1vEtxydtJUXrVRpMLx3il5SMJXeY7/exec',
 
@@ -150,6 +154,13 @@ const OmniTracker = {
           channel: 'whatsapp',
           placement: placement
         }, 'Contact');
+
+        // Google Ads Conversion Action: WhatsApp click
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'conversion', {
+            'send_to': `${CLINIC_CONFIG.googleAdsId}/${CLINIC_CONFIG.googleAdsWhatsAppConversionLabel}`
+          });
+        }
       }
 
       // B. Direct Phone Call Clicks
