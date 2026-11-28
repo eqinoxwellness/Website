@@ -134,7 +134,8 @@ const OmniTracker = {
 
     // A. WhatsApp Lead Clicks Tracking
     document.addEventListener('click', (e) => {
-      const waLink = e.target.closest('a[href*="wa.me"], a[href*="whatsapp.com"]');
+      // Matches wa.me, api.whatsapp.com, web.whatsapp.com and whatsapp:// links
+      const waLink = e.target.closest('a[href*="wa.me"], a[href*="whatsapp" i]');
       if (waLink) {
         const placement = waLink.closest('.floating-concierge') ? 'floating_concierge'
           : waLink.closest('.site-header') ? 'header'
@@ -1033,6 +1034,12 @@ function initLeadForm() {
       `;
 
       form.innerHTML = successHtml;
+
+      // 5. Land on /thank-you so the Google Ads form conversion (page-load URL rule) counts.
+      // Short delay lets the analytics hits above go out first. No form data goes in the URL.
+      setTimeout(() => {
+        window.location.assign('/thank-you');
+      }, 1200);
     });
   });
 }
