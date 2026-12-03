@@ -5,7 +5,7 @@
 - Address: Plot No. 69, 1st Floor, Kali Mandir Road, Satya Nagar, Bhubaneswar, Odisha 751007 (Above Sweekruti Creations)
 - Phone and WhatsApp: +91 63725 28534
 - Hours: 11am to 8pm, Saturday to Thursday. Closed on Fridays.
-- Consultations are with our consulting doctor.
+- Consultations are with Dr. Heena, Chief Consultant (Cosmetologist & Trichologist, Mental Health Counsellor, Child Counsellor; 15 years of clinical experience).
 - Serves: Satya Nagar, Saheed Nagar, Kharavela Nagar, Vani Vihar, Rasulgarh, Jaydev Vihar, Mancheswar, Nayapalli, Bhubaneswar.
 - Approach: every consultation starts with history and examination, followed by a plain explanation of options, costs and realistic expectations. No specific outcome is promised.
 
@@ -52,13 +52,13 @@
 - Alsavique hair restoration therapy: A hair restoration protocol from Italy (Alsavique) involving a planned course of scalp treatments using proprietary formulations.
 
 ### Homeopathy and counselling
-- Homeopathy (14 years of clinical experience): A detailed consultation covering your concern, general health and history, followed by a course of follow-up visits rather than a single appointment.
+- Homeopathy (15 years of clinical experience): A detailed consultation covering your concern, general health and history, followed by a course of follow-up visits rather than a single appointment.
 - Mental health counselling: A confidential conversation about stress, low mood, anxiety, sleep or other concerns affecting daily life, with referral when a specialist is the right next step.
 - Child counselling: Supportive sessions for children and young people, after an initial conversation with a parent or guardian.
 
 ## The clinic
 
-- [Our doctor](http://localhost:4321/about-the-doctor)
+- [Dr. Heena — Chief Consultant](https://www.equinoxwellness.in/about-the-doctor)
 - [Visit and contact](http://localhost:4321/contact)
 - [Privacy policy](http://localhost:4321/privacy-policy)
 
