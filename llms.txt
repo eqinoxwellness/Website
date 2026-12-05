@@ -1,37 +1,37 @@
 # Equinox Aesthetic & Wellness Centre
 
-> Doctor-led aesthetic, skin, hair and wellness consultations in Satya Nagar, Bhubaneswar. Assessment first, clear explanations, no pressure to commit.
+> Equinox Aesthetic & Wellness Centre (Equinox Clinic) in Satya Nagar, Bhubaneswar is led by Dr. Heena, who brings over 15 years of experience. It combines clinical hair and skin care, chronic diseases, weight management, and mental health counselling all under one roof.
 
 - Address: Plot No. 69, 1st Floor, Kali Mandir Road, Satya Nagar, Bhubaneswar, Odisha 751007 (Above Sweekruti Creations)
 - Phone and WhatsApp: +91 63725 28534
 - Hours: 11am to 8pm, Saturday to Thursday. Closed on Fridays.
-- Consultations are with Dr. Heena, Chief Consultant (Cosmetologist & Trichologist, Mental Health Counsellor, Child Counsellor; 15 years of clinical experience).
+- Chief Consultant: Dr. Heena (Cosmetologist & Trichologist, Mental Health Counsellor, Child Counsellor; over 15 years of clinical experience).
 - Serves: Satya Nagar, Saheed Nagar, Kharavela Nagar, Vani Vihar, Rasulgarh, Jaydev Vihar, Mancheswar, Nayapalli, Bhubaneswar.
 - Approach: every consultation starts with history and examination, followed by a plain explanation of options, costs and realistic expectations. No specific outcome is promised.
 
 ## Skin
 
-- [Acne consultation](http://localhost:4321/acne): Acne has more than one cause, and the right approach depends on which ones apply to you. The consultation is where we find that out, before anything is suggested.
-- [Pigmentation consultation](http://localhost:4321/pigmentation): Pigmentation looks similar on the surface but has different causes underneath: sun, hormones, inflammation or old marks. Treating the wrong cause can make it worse, so the consultation starts by working out which one you have.
-- [Skin rejuvenation consultation](http://localhost:4321/skin-rejuvenation): Dull or tired-looking skin is usually a mix of dehydration, texture and a routine that no longer suits you. We look at all three before recommending anything, including whether you need a session at all.
+- [Acne consultation](https://www.equinoxwellness.in/acne): Acne has more than one cause, and the right approach depends on which ones apply to you. The consultation is where we find that out, before anything is suggested.
+- [Pigmentation consultation](https://www.equinoxwellness.in/pigmentation): Pigmentation looks similar on the surface but has different causes underneath: sun, hormones, inflammation or old marks. Treating the wrong cause can make it worse, so the consultation starts by working out which one you have.
+- [Skin rejuvenation consultation](https://www.equinoxwellness.in/skin-rejuvenation): Dull or tired-looking skin is usually a mix of dehydration, texture and a routine that no longer suits you. We look at all three before recommending anything, including whether you need a session at all.
 
 ## Hair
 
-- [Hair fall and scalp consultation](http://localhost:4321/hair): Hair fall has many possible causes, from stress, diet and hormones to genetics and scalp conditions. The consultation narrows down which ones apply to you, because the options differ for each.
+- [Hair fall and scalp consultation](https://www.equinoxwellness.in/hair): Hair fall has many possible causes, from stress, diet and hormones to genetics and scalp conditions. The consultation narrows down which ones apply to you, because the options differ for each.
 
-## Hormones and weight
+## Hormones, chronic care, and weight
 
-- [Women’s wellness consultation](http://localhost:4321/womens-wellness): Irregular cycles, hormonal changes and their effect on skin, hair, energy and weight are often looked at separately. This consultation looks at them together, and tells you clearly when you need a gynaecologist or another specialist instead.
-- [Weight management consultation](http://localhost:4321/weight-management): Weight is shaped by food, sleep, stress, activity, hormones and medicines, and most people have already tried the simple advice. The assessment looks at what is specific to you before any plan is suggested.
+- [Women’s wellness consultation](https://www.equinoxwellness.in/womens-wellness): Irregular cycles, hormonal changes and their effect on skin, hair, energy and weight are often looked at separately. This consultation looks at them together, and tells you clearly when you need a gynaecologist or another specialist instead.
+- [Weight management consultation](https://www.equinoxwellness.in/weight-management): Weight is shaped by food, sleep, stress, activity, hormones and medicines, and most people have already tried the simple advice. The assessment looks at what is specific to you before any plan is suggested.
 
 ## Whole-person care
 
-- [Homeopathy consultation](http://localhost:4321/homeopathy): A homeopathy consultation is a long conversation about your concern, your history and your general health. It is usually followed by a series of follow-up visits rather than a single appointment.
-- [General and mental wellness consultation](http://localhost:4321/wellness): Some people come in with a specific concern. Others feel run down, stressed or out of balance and want to understand why. A wellness consultation starts with a broad conversation and ends with a small number of practical next steps.
+- [Homeopathy and chronic disease consultation](https://www.equinoxwellness.in/homeopathy): A homeopathy consultation is a long conversation about your concern, your history and your general health. It is usually followed by a series of follow-up visits rather than a single appointment.
+- [Mental health and child counselling](https://www.equinoxwellness.in/wellness): Some people come in with a specific concern. Others feel run down, stressed or out of balance and want to understand why. A wellness consultation starts with a broad conversation and ends with a small number of practical next steps.
 
 ## Treatment modalities
 
-- [All treatments](http://localhost:4321/treatments)
+- [All treatments](https://www.equinoxwellness.in/treatments)
 
 ### Skin
 - Advanced HydraFacial: A multi-step facial that cleanses, exfoliates, extracts and hydrates using a device with medical-grade serums.
@@ -59,9 +59,9 @@
 ## The clinic
 
 - [Dr. Heena — Chief Consultant](https://www.equinoxwellness.in/about-the-doctor)
-- [Visit and contact](http://localhost:4321/contact)
-- [Privacy policy](http://localhost:4321/privacy-policy)
+- [Visit and contact](https://www.equinoxwellness.in/contact)
+- [Privacy policy](https://www.equinoxwellness.in/privacy-policy)
 
 ## Optional
 
-- [Sitemap](http://localhost:4321/sitemap-index.xml)
+- [Sitemap](https://www.equinoxwellness.in/sitemap-index.xml)
